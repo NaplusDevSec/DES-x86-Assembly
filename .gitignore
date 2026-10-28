@@ -1,0 +1,22 @@
+# Executables & Binaries
+*.exe
+*.dll
+*.out
+
+# MASM / MSVC Build Artifacts
+*.obj
+*.lst
+*.pdb
+*.ilk
+*.idb
+*.rsp
+
+# Visual Studio & VS Code Caches
+.vs/
+.vscode/
+*.suo
+*.user
+
+# System Junk Files
+.DS_Store
+Thumbs.db
