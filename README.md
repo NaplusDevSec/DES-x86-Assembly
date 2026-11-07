@@ -1,4 +1,5 @@
 # x86 Assembly DES Command-Line Shell & File Encryption Engine
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 An implementation of a Command-Line Shell and File Encryption Engine using Classical DES (Data Encryption Standard) written in **x86 Assembly (32-bit Protected Mode, MASM Standard)**. Developed as a coursework project for 01476105 Computer Organization and Assembly Language at King Mongkut's Institute of Technology Ladkrabang (KMITL).
 
