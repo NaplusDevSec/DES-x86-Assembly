@@ -1,7 +1,7 @@
 ; ============================================================================
 ; Module C : DES 16-Round Feistel Core Engine
 ;
-; By: Naplus-crypto <https://github.com/Naplus-crypto>
+; By: Naplus <https://github.com/NaplusDevSec>
 ;
 ; Implements:
 ;   - Initial Permutation (IP) and Inverse Initial Permutation (IP^-1)
