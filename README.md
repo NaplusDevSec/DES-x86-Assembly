@@ -65,3 +65,6 @@ Then, run the program:
 ```cmd
 .\des.exe
 ```
+## License
+
+[MIT](LICENSE)
